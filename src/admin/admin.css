@@ -1,0 +1,127 @@
+/* ===== ADMIN LAYOUT ===== */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f6fa;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== SIDEBAR ===== */
+.admin-sidebar {
+  width: 240px;
+  background: #111;
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.admin-sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.admin-sidebar a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  padding: 10px 0;
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+.admin-sidebar a:hover {
+  opacity: 1;
+}
+
+.admin-sidebar button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: #e74c3c;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.admin-sidebar button:hover {
+  background: #c0392b;
+}
+
+/* ===== PAGE CONTENT ===== */
+.admin-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.admin-content h1 {
+  margin-bottom: 20px;
+}
+
+/* ===== FORMS ===== */
+.admin-form input,
+.admin-form textarea,
+.admin-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.admin-form button {
+  padding: 12px 20px;
+  background: #2ecc71;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.admin-form button:hover {
+  background: #27ae60;
+}
+
+/* ===== TABLES ===== */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.admin-table th {
+  background: #eee;
+}
+
+.admin-table button {
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.admin-table .edit-btn {
+  background: #3498db;
+  color: #fff;
+}
+
+.admin-table .edit-btn:hover {
+  background: #2980b9;
+}
+
+.admin-table .delete-btn {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.admin-table .delete-btn:hover {
+  background: #c0392b;
+}
